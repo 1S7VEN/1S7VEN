@@ -18,4 +18,12 @@ AI Product & Automation Builder — long-running agent workflows, cost & securit
 - **E-Commerce & Operations Automation**: Cross-border catalog/API integration, inventory, and pricing analytics
 - **Security & Deployment Architecture**: Data protection, access isolation, and resilient backend systems
 
+## Experience
+
+- **2024 – Present · E-Commerce Operations & AI Automation** — Cross-border product selection, supply-chain & API integration, compliance, unit-economics analysis, and long-running AI agent workflows.
+- **2021 – 2024 · Backend Engineer (Java)** — Backend APIs, web admin platforms, concurrency & high-availability tuning, deployment cost & security optimization.
+- **2018 – 2021 · Technical Support Consultant** — Hardware, software, and network diagnostics & technical support.
+
+> Certified Systems Architect · 8+ years across backend engineering, technical support, and cross-border e-commerce.
+
 [Explore all repositories →](https://github.com/1S7VEN?tab=repositories)
