@@ -25,4 +25,6 @@ AI Product & Automation Builder — long-running agent workflows, cost & securit
 
 > Certified Systems Architect · 8+ years across backend engineering, technical support, field sales, and cross-border e-commerce.
 
+Contact: [i6969699@gmail.com](mailto:i6969699@gmail.com)
+
 [Explore all repositories →](https://github.com/1S7VEN?tab=repositories)
